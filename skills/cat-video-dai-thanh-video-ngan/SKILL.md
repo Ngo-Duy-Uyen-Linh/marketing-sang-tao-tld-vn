@@ -51,4 +51,16 @@ Câu mở đầu mới: ... (điểm [số]) · chữ trên màn: ...
 Khung dọc: ...
 Ghi chú cho người duyệt: [học viên, quyền hình ảnh, nội dung bài học]
 ```
+
+## Lỗi hay gặp
+- Chọn đoạn cần câu trước mới hiểu: người xem lướt qua không hiểu, đoạn phải tự đứng được.
+- Cắt giữa câu hoặc giữa từ ở đầu, cuối đoạn: nghe giật, mốc phải rơi vào quãng lặng.
+- Giữ lời chào, kêu gọi thả tim, đọc số tài khoản trong đoạn: video ngắn phải vào thẳng ý chính.
+- Quên đoạn có mặt học viên, lời kể của khách: cần quyền hình ảnh trước khi đăng.
+
+## Kiểm trước khi giao
+- [ ] Mỗi đoạn có mốc bắt đầu, kết thúc, số giây, câu đầu và câu chốt.
+- [ ] Đoạn chạm từ cấm, chuyện riêng của học viên đã ghi trong ghi chú cho người duyệt.
+- [ ] Câu mở đầu mới đã chấm bằng `cham-cau-mo-dau`.
+
 Kết thúc bằng câu hỏi: **cắt đoạn nào, hay đổi đoạn nào?**

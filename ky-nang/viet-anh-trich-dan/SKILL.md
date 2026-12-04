@@ -53,4 +53,9 @@ Chữ trên ảnh (chia dòng): ...
 Chú thích: ...
 Ghi chú cho người duyệt: [hết câu, hết ảnh, quyền hình ảnh]
 ```
+
+## Lỗi hay gặp
+- Sửa chữ của câu trích cho gọn: câu trích phải đúng lời đã duyệt trong ngân hàng.
+- Dùng lại câu hoặc ảnh trong khoảng không lặp tổ chức đặt: khách nhận ra bị lặp.
+
 Kết thúc bằng câu hỏi: **dùng câu và ảnh này hay đổi?**

@@ -63,4 +63,15 @@ Câu cứu khi vắng tương tác: ... · câu lấp chỗ: ...
 Người trực bình luận: [câu ghim, 5 câu hỏi dự kiến và câu trả lời, việc cần báo]
 Cần xác nhận: ...
 ```
+
+## Lỗi hay gặp
+- Đọc ưu đãi, giá, số chỗ không có trong tài liệu: thành hứa ngoài chính sách.
+- Chỉ có một hướng thuyết phục: buổi vắng tương tác thì không có đường đổi.
+- Bỏ quên việc của người trực bình luận: câu hỏi của khách trôi mất.
+
+## Kiểm trước khi giao
+- [ ] Mỗi khối có thời lượng, người nói, câu chốt.
+- [ ] Lời mời có nguồn trong tài liệu của tổ chức.
+- [ ] Có câu cứu khi vắng tương tác và năm câu hỏi dự kiến kèm câu trả lời.
+
 Kết thúc bằng câu hỏi: **duyệt kịch bản này hay sửa khối nào?**

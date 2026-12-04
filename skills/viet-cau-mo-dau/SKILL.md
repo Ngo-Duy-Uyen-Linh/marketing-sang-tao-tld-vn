@@ -70,4 +70,12 @@ Với mỗi câu giữ lại, ghi câu đó **buộc phần sau** phải làm g�
 Đã viết [số] câu, giữ 3. Chất liệu lấy từ: [...]
 Ghi chú cho người duyệt: [câu nào chạm mức rủi ro cao, cần xác nhận gì]
 ```
+
+## Lỗi hay gặp
+- Ba câu giữ lại cùng một nhóm: phải thuộc ba nhóm khác nhau.
+- Câu kéo mà phần sau không làm được điều câu hứa.
+
+## Kiểm trước khi giao
+- [ ] Ba câu qua hai cổng của `cham-cau-mo-dau`; chất liệu lấy từ chính bài.
+
 Kết thúc bằng câu hỏi: **dùng câu nào, hay sửa chỗ nào?**

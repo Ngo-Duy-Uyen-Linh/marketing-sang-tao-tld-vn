@@ -58,4 +58,15 @@ Cặp 3: ...
 Đề xuất: cặp [số] vì ... · thử thêm: [có/không]
 Ghi chú cho người duyệt: [quyền hình ảnh]
 ```
+
+## Lỗi hay gặp
+- Tiêu đề và chữ trên ảnh nói cùng một điều: phí chỗ, ảnh phải nói điều tiêu đề không nói.
+- Hứa trong tiêu đề điều video không có: người xem bỏ đi ngay, mất lòng tin.
+- Dùng ảnh người thật chưa có quyền.
+
+## Kiểm trước khi giao
+- [ ] Mỗi cặp có số ký tự tiêu đề, chữ trên ảnh tối đa ba từ.
+- [ ] Câu mở đầu video xác nhận lời hứa của cặp được chọn.
+- [ ] Quyền hình ảnh ghi trong ghi chú cho người duyệt.
+
 Kết thúc bằng câu hỏi: **dùng cặp nào?**

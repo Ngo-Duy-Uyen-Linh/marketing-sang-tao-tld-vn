@@ -67,4 +67,10 @@ Kêu gọi: ...
 Chú thích đăng kèm (2 đến 3 câu) và thẻ chủ đề: ...
 Ghi chú cho người duyệt: [cần xác nhận, quyền hình ảnh, câu bắt buộc]
 ```
+
+## Lỗi hay gặp
+- Nhồi hai ý vào một video ngắn: người xem không nhớ ý nào.
+- Chữ trên màn chép lại lời nói: người xem tắt tiếng không có thêm gì, chữ phải tóm ý.
+- Kết video bằng lời chào dài: người xem lướt đi trước lời kêu gọi.
+
 Kết thúc bằng câu hỏi: **duyệt kịch bản này hay sửa chỗ nào?**

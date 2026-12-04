@@ -61,4 +61,15 @@ BẢN VIẾT LẠI:
 | Câu cũ | Dấu vết | Câu mới |
 Giữ nguyên có chủ ý: [tên riêng, câu trích, từ của tổ chức]
 ```
+
+## Lỗi hay gặp
+- Sửa luôn tên riêng, câu trích, từ của tổ chức: làm sai sự thật, những chỗ này giữ nguyên.
+- Viết lại mà thêm chi tiết mới cho sinh động: thành bịa, chỉ được sắp lại điều đã có.
+- Bỏ hết cảm xúc cho thật khô: mất giọng người thật, giữ dấu hiệu giọng của tổ chức.
+
+## Kiểm trước khi giao
+- [ ] Bản mới không thêm sự kiện, số liệu, lời hứa nào so với bản cũ.
+- [ ] Mỗi chỗ sửa có trong bảng câu cũ, dấu vết, câu mới.
+- [ ] Đọc to bản mới nghe như người của tổ chức nói.
+
 Kết thúc bằng câu hỏi: **dùng bản này hay sửa chỗ nào?**

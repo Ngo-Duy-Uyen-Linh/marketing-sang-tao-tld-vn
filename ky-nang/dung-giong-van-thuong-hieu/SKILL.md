@@ -62,4 +62,15 @@ Ba cặp câu sửa mẫu: [chung chung] → [theo giọng]
 Kết quả viết thử: trúng [số]/[số] dấu hiệu · trượt: ...
 Lớp chưa xác định được (thiếu bài): ...
 ```
+
+## Lỗi hay gặp
+- Đặt dấu hiệu giọng theo cảm nhận mà không có câu trích làm bằng chứng: không kiểm lại được.
+- Dựng giọng từ quá ít bài: ghi mức tin cậy thấp và lớp chưa xác định được.
+- Lấy bài do máy viết làm mẫu: học nhầm giọng máy.
+
+## Kiểm trước khi giao
+- [ ] Mỗi dấu hiệu có ít nhất một câu trích và số bài.
+- [ ] Có danh sách "không bao giờ" và cách xưng hô.
+- [ ] Bản viết thử đã so với bài thật, ghi số dấu hiệu trúng và trượt.
+
 Kết thúc bằng câu hỏi: **duyệt tài liệu giọng văn này để nạp vào kho tri thức, hay sửa chỗ nào?**

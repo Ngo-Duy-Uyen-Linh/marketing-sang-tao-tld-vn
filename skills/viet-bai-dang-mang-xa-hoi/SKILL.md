@@ -70,4 +70,15 @@ Thẻ chủ đề: ...
 Bản cho kênh khác: ...
 Ghi chú cho người duyệt: ...
 ```
+
+## Lỗi hay gặp
+- Đăng cùng một bài cho mọi kênh: mỗi kênh độ dài, cách đọc khác nhau.
+- Dòng đầu không có lý do để đọc tiếp: phần hay ở dưới không ai thấy.
+- Nhiều lời kêu gọi trong một bài: khách không biết làm gì.
+
+## Kiểm trước khi giao
+- [ ] Dòng đầu đã chấm bằng `cham-cau-mo-dau`.
+- [ ] Một lời kêu gọi hợp loại bài.
+- [ ] Ảnh có nguồn và quyền dùng; giá, ưu đãi có trong tài liệu.
+
 Kết thúc bằng câu hỏi: **duyệt bài này hay sửa chỗ nào?**

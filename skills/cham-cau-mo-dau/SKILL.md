@@ -79,4 +79,13 @@ Cụ thể [số] · Nói thẳng [số] · Cái giá [số] · Tò mò [số] �
 Ba việc: xác nhận tiêu đề [có/không] · mở câu hỏi [có/không] · cho thấy phần thưởng [có/không]
 Gợi ý sửa: ...
 ```
+
+## Lỗi hay gặp
+- Chấm cao vì câu hay mà sai sự thật: trượt cổng Đúng sự thật là loại, không cộng điểm bù.
+- Chỉ đưa điểm mà không chỉ tiêu chí yếu nhất: người viết không biết sửa chỗ nào.
+
+## Kiểm trước khi giao
+- [ ] Mỗi câu có kết quả hai cổng, năm điểm, điểm cuối, tiêu chí yếu nhất.
+- [ ] Gợi ý sửa nhắm đúng tiêu chí yếu nhất.
+
 Nhiều câu thì xếp theo điểm giảm dần. Kết thúc bằng câu hỏi: **dùng câu nào?**
